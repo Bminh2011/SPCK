@@ -1,9 +1,10 @@
 const products = [
-  {id:1, name:"Trà Sữa Trân Châu Đường Đen", price:35000, cat:"trasua", img:"https://th.bing.com/th/id/OIP.l9EGSd4bdpokCk7EN7y3GAHaHa?w=196&h=210&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"},
+  {id:1, name:"Trà Sữa Trân Châu Đường Đen", price:35000, cat:"trasua", img:"https://www.bing.com/th/id/OIP.V1x45a263htiSm8-e2geyAHaEo?w=208&h=152&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2"},
   {id:2, name:"Trà Sữa Matcha", price:40000, cat:"trasua", img:"https://th.bing.com/th/id/OIP.l9EGSd4bdpokCk7EN7y3GAHaHa?w=196&h=210&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"},
   {id:3, name:"Cà Phê Sữa Đá", price:25000, cat:"cafe", img:"https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=500"},
-  {id:4, name:"Cà Phê Muối", price:30000, cat:"cafe", img:"https://images.unsplash.com/photo-1617196038820-1f3e5c8b6d4c?w=500"},
-];
+  {id:4, name:"Cà Phê Muối", price:30000, cat:"cafe", img:"https://www.bing.com/th/id/OIP.3JZMlEVSbesDY1OihjxYeQHaE8?w=237&h=152&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2"},
+  {id:5, name:"Trà Chanh", price:20000, cat:"tra", img:"https://th.bing.com/th/id/OIP.OVDQMujSy2s5MhtJaQpfbQHaE8?w=253&h=210&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3https://th.bing.com/th/id/OIP.OVDQMujSy2s5MhtJaQpfbQHaE8?w=253&h=210&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"},
+  {id:6, name:"Trà Đào", price:25000, cat:"tra", img:"https://th.bing.com/th/id/OIP.fCjhXQEB4EdNk7EBQRKY1AHaHa?w=183&h=210&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"},];
 
 let currentCat = 'all';
 let cart = JSON.parse(localStorage.getItem('myCart') || '[]');
